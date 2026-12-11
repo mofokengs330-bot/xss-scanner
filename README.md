@@ -8,7 +8,6 @@ pkg update && pkg upgrade
 
 Step 2: Install requirements
 
-pkg install python git
 pip install requests beautifulsoup4 colorama
 
 Step 3: Clone the repository
