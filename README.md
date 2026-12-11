@@ -70,6 +70,7 @@ Disclaimer
 This tool is intended for authorised security testing and educational purposes only. Do not scan websites without permission.
 
 Developer
+
 SIMPHIWE MOFOKENG 
 
 
