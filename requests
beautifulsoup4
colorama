@@ -1,0 +1,34 @@
+#XSS SCANNER
+
+Installation (Termux)
+
+Step 1: Update Termux
+
+pkg update && pkg upgrade
+
+Step 2: Install requirements
+
+pkg install python git
+pip install requests beautifulsoup4 colorama
+
+Step 3: Clone the repository
+
+git clone https://github.com/mofokengs330-bot/xss-scanner.git
+
+Step 4: Enter the folder
+
+cd xss-scanner
+
+Step 5: Run the scanner
+
+python xss.py
+
+Requirements
+
+- Android
+- Termux
+- Python 3
+
+Disclaimer
+
+For authorised security testing and educational purposes only.
